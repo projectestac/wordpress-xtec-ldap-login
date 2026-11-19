@@ -4,7 +4,7 @@
  * Plugin URI: https://github.com/projectestac/wordpress-xtec-ldap-login
  * Description: Overrides the core WordPress authentication method to allow the user authentication and registration
  *              through LDAP or OAuth. It also adds an API function for a web service authentication
- * Version: 3.0
+ * Version: 4.0
  * Author: Francesc Bassas & Toni Ginard
  */
 
