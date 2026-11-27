@@ -621,11 +621,14 @@ function xtec_oauth_add_login_button()
             document.addEventListener('DOMContentLoaded', function () {
                 // Move the standard form elements to a hidden container. They are moved, not copied, so that the
                 // fields keep working (WordPress enables and handles them with JavaScript) and aren't duplicated.
+                // The CAPTCHA of CAPTCHA 4WP is also moved, as it is only needed to log in with the password.
                 const loginForm = document.getElementById('loginform');
                 const formContainer = document.createElement('div');
                 formContainer.className = 'xtec-form-container';
 
-                const formElements = loginForm.querySelectorAll('p, .user-pass-wrap, .forgetmenot, .submit');
+                const formElements = loginForm.querySelectorAll(
+                    'p, .user-pass-wrap, .c4wp_captcha_field, .forgetmenot, .submit'
+                );
                 formElements.forEach(function (el) {
                     formContainer.appendChild(el);
                 });
